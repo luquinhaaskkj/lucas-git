@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Escola de Marcenaria Hobby | Faça Você Mesmo</title>
+
+<style>
+
+:root{
+  --laranja:#ff6a00;
+  --cinza:#1f1f1f;
+  --cinza2:#2c2c2c;
+  --madeira:#b57a4b;
+  --branco:#f5f5f5;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:var(--cinza);
+  color:var(--branco);
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 8%;
+  background:rgba(0,0,0,0.8);
+  border-bottom:3px solid var(--laranja);
+  position:sticky;
+  top:0;
+}
+
+.logo{
+  font-size:1.4rem;
+  font-weight:bold;
+  color:var(--laranja);
+  letter-spacing:1px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  transition:.3s;
+}
+
+nav a:hover{
+  color:var(--laranja);
+}
+
+/* HERO */
+.hero{
+  height:90vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0 8%;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.3)),
+    url('https://images.unsplash.com/photo-1504148455328-c376907d081c') center/cover no-repeat;
+}
+
+.hero-content{
+  max-width:600px;
+}
+
+.hero h1{
+  font-size:3rem;
+  color:var(--laranja);
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:1.2rem;
+  margin-bottom:25px;
+  color:#ddd;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 28px;
+  background:var(--laranja);
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:6px;
+  transition:.3s;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+  background:#ff7b1a;
+}
+
+/* BENEFÍCIOS */
+.section{
+  padding:80px 8%;
+}
+
+.title{
+  text-align:center;
+  font-size:2.2rem;
+  margin-bottom:50px;
+  color:var(--laranja);
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:var(--cinza2);
+  padding:25px;
+  border-left:4px solid var(--madeira);
+  border-radius:8px;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-left:4px solid var(--laranja);
+}
+
+.card h3{
+  color:var(--laranja);
+  margin-bottom:10px;
+}
+
+/* PROVA SOCIAL */
+.testimonials{
+  background:#151515;
+}
+
+.testimonial{
+  background:var(--cinza2);
+  padding:20px;
+  border-radius:8px;
+  margin-bottom:20px;
+  border-left:4px solid var(--laranja);
+}
+
+/* CTA FINAL */
+.cta{
+  text-align:center;
+  background:linear-gradient(135deg,#111,#2a2a2a);
+  padding:80px 8%;
+  border-top:3px solid var(--laranja);
+}
+
+.cta h2{
+  font-size:2.3rem;
+  margin-bottom:20px;
+  color:var(--laranja);
+}
+
+.cta p{
+  margin-bottom:25px;
+  color:#ddd;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:25px;
+  background:#000;
+  border-top:2px solid var(--laranja);
+  font-size:0.9rem;
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+  .hero h1{
+    font-size:2.2rem;
+  }
+
+  header{
+    flex-direction:column;
+    gap:10px;
+  }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ESCOLA DE MARCENARIA DIY</div>
+  <nav>
+    <a href="#beneficios">Benefícios</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#cta">Inscrição</a>
+  </nav>
+</header>
+
+<section class="hero">
+
+  <div class="hero-content">
+
+    <h1>Aprenda Marcenaria do Zero e Crie Peças Profissionais</h1>
+
+    <p>
+      Transforme madeira em renda extra ou hobby terapêutico. Aprenda técnicas reais de marcenaria com projetos práticos.
+    </p>
+
+    <a href="#cta" class="btn">Quero Começar Agora</a>
+
+  </div>
+
+</section>
+
+<section id="beneficios" class="section">
+
+  <h2 class="title">Por que aprender marcenaria?</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>🔨 Mão na massa</h3>
+      <p>Aprenda criando projetos reais desde a primeira aula.</p>
+    </div>
+
+    <div class="card">
+      <h3>💰 Renda extra</h3>
+      <p>Venda móveis personalizados e aumente sua renda mensal.</p>
+    </div>
+
+    <div class="card">
+      <h3>🪵 Hobby terapêutico</h3>
+      <p>Reduza o estresse criando peças com as próprias mãos.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="depoimentos" class="section testimonials">
+
+  <h2 class="title">O que nossos alunos dizem</h2>
+
+  <div class="testimonial">
+    "Nunca tinha pegado em ferramentas e hoje faço móveis completos!"
+  </div>
+
+  <div class="testimonial">
+    "Comecei como hobby e hoje vendo minhas peças no fim de semana."
+  </div>
+
+  <div class="testimonial">
+    "Curso direto ao ponto, sem enrolação. Muito prático!"
+  </div>
+
+</section>
+
+<section id="cta" class="cta">
+
+  <h2>Comece sua jornada na marcenaria hoje</h2>
+
+  <p>Turmas limitadas para garantir acompanhamento de qualidade.</p>
+
+  <a href="#" class="btn">Garantir minha vaga</a>
+
+</section>
+
+<footer>
+  © 2026 Escola de Marcenaria DIY - Todos os direitos reservados
+</footer>
+
+</body>
+</html>
